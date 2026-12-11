@@ -14,6 +14,8 @@ is disabled by default, so the display and departure updates run around the cloc
 Set `TRAM_OVERNIGHT_SLEEP=1` to pause the display and departure requests and
 turn off Wi-Fi from 00:30 to 05:30 in the configured time zone.
 
+####This does not yet work
+
 Power settings are under `build_flags` in `platformio.ini`:
 
 - **Timed deep sleep** is used only when the overnight window is enabled:
