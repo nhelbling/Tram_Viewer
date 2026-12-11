@@ -1,5 +1,26 @@
 # Tram_Viewer
-Arduino Project which shows the live schedule for a tram station in Switzerland
+Arduino Project which shows the live schedule for a tram station in Switzerland.
+
+## Version History
+
+### Current Version 1.0
+- Display outputs the the departure time of the trams/buses on the selected lines (and the wished direction
+- When the departure time becomes 0, either a tram symbol or a bus symbol will be displayed for 30sec to visualise that the departure is imminent.
+- The schedule is updated every 15sec to be able to react to changes in the timetables like delays or cancellations.
+- The API has a precision of minutes.
+
+### Next Version 1.1
+- Add a sleeping mode to save power during the night which is partially implemented but does not work at the moment.
+See below for further details
+
+### Future Version Ideas
+Add weather forecast to see the following information:
+- Whats the weather now
+- Is it going to rain today
+- Temperature Range
+- UV Index
+
+## Make it Work
 
 Copy `include/credentials.example.h` to `include/credentials.h` and edit the
 Wi-Fi credentials, station, routes, display labels, and time zone there. Use the
@@ -7,7 +28,7 @@ API's exact names for the termini and plain ASCII or CP437 for display labels.
 The local header and PlatformIO build output are ignored by Git; compiled
 firmware contains the local settings, so build with placeholders for public releases.
 
-### Power and wiring (Wemos D1 R1)
+## Power and wiring (Wemos D1 R1)
 
 The ESP8266 uses Wi-Fi modem sleep between requests. The overnight sleep window
 is disabled by default, so the display and departure updates run around the clock.
